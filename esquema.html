@@ -1,0 +1,61 @@
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Colorido Pastel-YF</title>
+<link rel="stylesheet" href="diseño.css" />
+</head>
+<body>
+<header class="site-header">
+<h1>🌸 Mi Lista Colorida</h1>
+<div class="controls">
+<button id="themeToggle" aria-pressed="false" title="Alternar tema">🌙</button>
+</div>
+</header>
+
+
+<main>
+<section class="todo-app" aria-labelledby="app-title">
+<h2 id="app-title" class="sr-only">Aplicación de Tareas</h2>
+
+
+<form id="taskForm" class="task-form" autocomplete="off">
+<input id="taskInput" name="task" type="text" placeholder="Escribe una tarea y presiona Enter" aria-label="Nueva tarea" />
+<button type="submit" id="addBtn" aria-label="Agregar tarea">➕ Agregar</button>
+</form>
+
+
+<div class="meta">
+<p id="feedback" role="status" aria-live="polite"></p>
+<div class="counters">
+<span id="totalCount">0</span> tareas • <span id="pendingCount">0</span> pendientes
+</div>
+</div>
+
+
+<ul id="tasksList" class="tasks-list" aria-live="polite"></ul>
+
+
+<div class="footer-actions">
+<div class="filters">
+<button data-filter="all" class="filter-btn active">Todas</button>
+<button data-filter="pending" class="filter-btn">Pendientes</button>
+<button data-filter="completed" class="filter-btn">Completadas</button>
+</div>
+<button id="clearCompleted" class="clear-btn">🧹 Eliminar completadas</button>
+</div>
+</section>
+<img src="imagen/1.png" alt="" class="im">
+<img src="imagen/2.png" alt="" class="im2">
+
+</main>
+
+
+<footer class="site-footer">
+<small>Fernando Trujillo & Yuvilis Lamprea</small>
+</footer>
+
+
+<script src="funcion.js" defer></script>
+</body>
+</html>
